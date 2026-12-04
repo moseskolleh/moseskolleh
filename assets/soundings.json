@@ -1,9 +1,8 @@
 {
-  "reading_date": "2026-12-03",
+  "reading_date": "2026-12-04",
   "rhine": {
-    "latest": 1336,
+    "latest": 1250,
     "series": [
-      685,
       662,
       654,
       653,
@@ -32,12 +31,13 @@
       1635,
       1529,
       1414,
-      1336
+      1308,
+      1250
     ],
     "station": "Lobith",
     "quantity": "Q",
     "unit": "m3/s",
-    "sounded": "2026-12-03"
+    "sounded": "2026-12-04"
   },
   "co2": {
     "latest": 428.4,
@@ -56,11 +56,11 @@
       424.68
     ],
     "source": "NOAA GML global trend",
-    "sounded": "2026-12-03"
+    "sounded": "2026-12-04"
   },
   "rain": {
     "station": "Monza v.Monte Generoso",
-    "total_30d": 116.2,
+    "total_30d": 116.4,
     "daily": [
       0.0,
       0.0,
@@ -91,7 +91,7 @@
       0.0,
       0.2,
       0.0,
-      0.0
+      0.2
     ],
     "days": [
       "2026-11-04",
@@ -127,6 +127,6 @@
     ],
     "unit": "mm",
     "source": "ARPA Lombardia",
-    "sounded": "2026-12-03"
+    "sounded": "2026-12-04"
   }
 }
